@@ -1,10 +1,12 @@
 # Hi, I'm Shamoon Abbas 👋
 
-**AI Engineer** building generative AI, LLM agents and production ML systems. Based in Islamabad, Pakistan.
+**AI Engineer** with a software engineering background. I build generative AI, LLM agents and production ML systems, and the full-stack products around them. Based in Islamabad, Pakistan.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shamoon--abbas-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shamoon-abbas)
 
 - 💼 AI Engineer at **Funsol Technologies**, working on generative video pipelines, agentic AI and GPU inference
+- 🧩 Full-stack engineer: recently built **Venn**, **Planora** and **NeoCall**
+- 📱 Flutter developer: e-commerce, car rental and voice assistant apps
 - 🎓 B.S. Software Engineering, COMSATS University Islamabad (2022–2026)
 - 🏆 **Best Final Year Project Award 2026** for [NeoCall](https://github.com/Maher-Shamoon/NeoCall)
 
@@ -13,9 +15,18 @@
 | Project | What it does | Built with |
 |---|---|---|
 | **[NeoCall](https://github.com/Maher-Shamoon/NeoCall)** | Multi-tenant AI voice agents that answer and place real phone calls, with RAG, barge-in and voice cloning | LangGraph, FastAPI, Twilio, MongoDB |
-| **[Planora](https://planora-web-beta.vercel.app/)** (live demo) | Checks building plan PDFs against city building codes and flags issues with page-level references | Next.js, FastAPI, Supabase, Vision AI, RAG |
-| **[Venn](https://venn-web-beta.vercel.app/)** (live demo) | Matches invoices, payments and customer emails, and opens evidence-backed case files for mismatches | React, FastAPI, Supabase, SQLAlchemy |
+| **[Venn](https://venn-web-beta.vercel.app/)** ([demo](https://venn-web-beta.vercel.app/demo)) | Multi-tenant accounts receivable platform that reconciles invoices, payments and emails into evidence-backed case files, with human approval for every write-off | React, TypeScript, FastAPI, PostgreSQL, Supabase, Docker |
+| **[Planora](https://planora-web-beta.vercel.app/)** (live) | Pre-checks Los Angeles ADU building plans against a rule library, with expert review, architect collaboration and readiness reports | TypeScript, Hono, PostgreSQL, Drizzle, Playwright |
 | **[AI Logistics OS](https://github.com/Maher-Shamoon/NUST_Logistics)** | Control tower that predicts delivery delays, reroutes vehicles and handles refunds with an auditable rule engine | TypeScript, React, Node.js, Prisma |
+
+## Mobile apps
+
+Flutter projects, hosted on my earlier account, [Shamoon-Abbas](https://github.com/Shamoon-Abbas):
+
+- **[ECom](https://github.com/Shamoon-Abbas/ECom)**: e-commerce app with user and admin sides, order tracking and Stripe payments, on Firebase
+- **[RentApp](https://github.com/Shamoon-Abbas/RentApp)**: car rental app with maps, using BLoC and Firebase
+- **[VoiceAssistant](https://github.com/Shamoon-Abbas/VoiceAssistant)**: voice assistant with speech recognition and text to speech
+- **[GPACalculator](https://github.com/Shamoon-Abbas/GPACalculator)**: GPA calculator that exports results as an image
 
 ## More AI projects
 
@@ -31,10 +42,12 @@
 |---|---|
 | **LLMs and agents** | LangChain, LangGraph, LangSmith, CrewAI, MCP, OpenAI and Anthropic APIs, Hugging Face, Ollama |
 | **Generative media** | ComfyUI, Wan2GP, ControlNet, LoRA, FP8/GGUF quantization |
-| **RAG and data** | FAISS, ChromaDB, MongoDB Atlas, PostgreSQL, hybrid search |
-| **Backend and web** | Python, FastAPI, Pydantic, Node.js, React, Next.js |
+| **RAG and data** | FAISS, ChromaDB, MongoDB Atlas, hybrid search |
+| **Backend** | Python, FastAPI, Pydantic, SQLAlchemy, Node.js, PostgreSQL, Supabase |
+| **Frontend** | TypeScript, React, Next.js, Tailwind CSS |
+| **Mobile** | Flutter, Dart, BLoC, Firebase |
 | **Infrastructure** | Docker, RunPod, CUDA, Linux, CI/CD, Vercel |
 
 ## Get in touch
 
-Open to conversations about AI engineering, agents and generative media. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/shamoon-abbas).
+Open to conversations about AI engineering, agents and full-stack products. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/shamoon-abbas).

@@ -6,7 +6,6 @@
 
 - 💼 AI Engineer at **Funsol Technologies**, working on generative video pipelines, agentic AI and GPU inference
 - 🧩 Full-stack engineer: recently built **Venn**, **Planora** and **NeoCall**
-- 📱 Flutter developer: e-commerce, car rental and voice assistant apps
 - 🎓 B.S. Software Engineering, COMSATS University Islamabad (2022–2026)
 - 🏆 **Best Final Year Project Award 2026** for [NeoCall](https://github.com/Maher-Shamoon/NeoCall)
 
@@ -18,15 +17,6 @@
 | **[Venn](https://venn-web-beta.vercel.app/)** ([demo](https://venn-web-beta.vercel.app/demo)) | Multi-tenant accounts receivable platform that reconciles invoices, payments and emails into evidence-backed case files, with human approval for every write-off | React, TypeScript, FastAPI, PostgreSQL, Supabase, Docker |
 | **[Planora](https://planora-web-beta.vercel.app/)** (live) | Pre-checks Los Angeles ADU building plans against a rule library, with expert review, architect collaboration and readiness reports | TypeScript, Hono, PostgreSQL, Drizzle, Playwright |
 | **[AI Logistics OS](https://github.com/Maher-Shamoon/NUST_Logistics)** | Control tower that predicts delivery delays, reroutes vehicles and handles refunds with an auditable rule engine | TypeScript, React, Node.js, Prisma |
-
-## Mobile apps
-
-Flutter projects, hosted on my earlier account, [Shamoon-Abbas](https://github.com/Shamoon-Abbas):
-
-- **[ECom](https://github.com/Shamoon-Abbas/ECom)**: e-commerce app with user and admin sides, order tracking and Stripe payments, on Firebase
-- **[RentApp](https://github.com/Shamoon-Abbas/RentApp)**: car rental app with maps, using BLoC and Firebase
-- **[VoiceAssistant](https://github.com/Shamoon-Abbas/VoiceAssistant)**: voice assistant with speech recognition and text to speech
-- **[GPACalculator](https://github.com/Shamoon-Abbas/GPACalculator)**: GPA calculator that exports results as an image
 
 ## More AI projects
 
@@ -45,7 +35,6 @@ Flutter projects, hosted on my earlier account, [Shamoon-Abbas](https://github.c
 | **RAG and data** | FAISS, ChromaDB, MongoDB Atlas, hybrid search |
 | **Backend** | Python, FastAPI, Pydantic, SQLAlchemy, Node.js, PostgreSQL, Supabase |
 | **Frontend** | TypeScript, React, Next.js, Tailwind CSS |
-| **Mobile** | Flutter, Dart, BLoC, Firebase |
 | **Infrastructure** | Docker, RunPod, CUDA, Linux, CI/CD, Vercel |
 
 ## Get in touch

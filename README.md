@@ -31,9 +31,9 @@ Reads Los Angeles ADU drawings with a text parser and a vision model, then check
 `Vision LLMs` `Structured outputs` `Human in the loop` `TypeScript` `Hono` `PostgreSQL`
 
 ### 💸 [Venn](https://venn-web-beta.vercel.app/): evidence-backed accounts receivable
-Reconciles invoices, payments and customer emails into case files with a full evidence trail. AI is optional and may only phrase sentences that cite stored records. It never chooses or performs an action. [Try the demo](https://venn-web-beta.vercel.app/demo).
+Reconciles invoices, payments and customer emails into case files with a full evidence trail. An LLM explains cases and reads PDFs, and code drops any sentence or row it can't trace back to the source. A person approves everything that matters. [Try the demo](https://venn-web-beta.vercel.app/demo).
 
-`React` `TypeScript` `FastAPI` `PostgreSQL` `Supabase` `Docker`
+`Grounded LLM outputs` `React` `TypeScript` `FastAPI` `PostgreSQL` `Supabase`
 
 ### 🚚 [AI Logistics OS](https://github.com/Maher-Shamoon/NUST_Logistics): auditable agentic control tower
 Scores delivery risk, reroutes vehicles and issues refunds on a simulated fleet. An LLM writes the messages, while a rule engine makes every decision, with spending caps, a circuit breaker and a full audit log.
